@@ -1,0 +1,8 @@
+La seguridad digital es fundamental para proteger plataformas tecnológicas utilizadas por comunidades.  
+Permite evitar el acceso no autorizado a la información y reduce riesgos de ataques o filtraciones de datos.  
+Además, protege la identidad y privacidad de los usuarios que participan en la plataforma.  
+En sistemas comunitarios, la confianza depende directamente de la seguridad implementada.  
+El uso de buenas prácticas en Linux ayuda a mantener el control del sistema.  
+También permite administrar servidores de forma más eficiente y segura.  
+La terminal facilita el monitoreo y control del sistema operativo.  
+En general, la seguridad digital es clave para garantizar plataformas confiables y responsables.  

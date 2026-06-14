@@ -1,0 +1,5 @@
+El comando uname -a muestra información del sistema operativo, como la versión del kernel, arquitectura y detalles del sistema Linux.  
+Esto permite conocer las características técnicas del servidor o equipo en uso.
+
+El comando whoami muestra el usuario actual con el que se está trabajando en el sistema.  
+Es útil porque permite verificar qué permisos tiene el usuario y evitar errores de acceso o seguridad.
